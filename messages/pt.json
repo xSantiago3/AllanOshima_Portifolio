@@ -1,4 +1,21 @@
 {
+  "lab": {
+    "names": ["Command Center", "Knowledge Graph", "Análise da causa raiz", "Autocorreção", "Ansible AWX"],
+    "source": "GitHub",
+    "kicker": "AIOPS / 01",
+    "watch": "Ver demonstração em vídeo · 26s",
+    "title": "Live Engineering Lab",
+    "launch": "Simular incidente completo",
+    "graph": "Explorar o grafo",
+    "intro": "Investigue uma falha, acompanhe o impacto e valide a recuperação de uma loja com dez serviços. Demonstração interativa com dados fictícios.",
+    "steps": [
+      "Simule um incidente crítico e acompanhe os indicadores.",
+      "Explore as dependências e teste o impacto de uma falha.",
+      "Examine os sinais e a causa provável.",
+      "Revise a alteração sugerida antes da automação.",
+      "Simule o playbook e confira o resultado da validação."
+    ]
+  },
   "meta": {
     "title": "Allan Oshima — Engenheiro de IA/ML · Agentes & AIOps",
     "description": "Portfólio gamificado de Allan Oshima, especialista em IA/ML. Agentes de IA, automações inteligentes, GenAI e AIOps. Percorra os projetos como uma jornada.",

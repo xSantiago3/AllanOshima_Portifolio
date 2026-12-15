@@ -9,7 +9,7 @@ import { ui } from "@/lib/ui";
 import { sfx } from "@/lib/sfx";
 
 export function Hero() {
-  const { dict } = useI18n();
+  const { dict, locale } = useI18n();
   const reduce = useReducedMotion();
 
   useEffect(() => {
@@ -23,7 +23,7 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative flex min-h-[100dvh] flex-col items-center justify-center overflow-hidden px-4 text-center"
+      className="relative flex min-h-[100dvh] py-24 flex-col items-center justify-center overflow-hidden px-4 text-center"
     >
       {/* giant faint glyph */}
       <span
@@ -55,8 +55,13 @@ export function Hero() {
           {dict.hero.tagline}
         </p>
 
-        <div className="mt-9 flex flex-col items-center gap-3 sm:flex-row">
-          <a href="#origin" onClick={() => { sfx("blip"); progress.start(); }} className="btn-gold">
+        <a className="btn-gold mt-7" href={`/lab/?lang=${locale}`}>
+          <Icon name="play" size={16} />
+          {dict.lab.launch}
+        </a>
+        <a className="mt-3 text-sm text-[var(--color-gold)] underline underline-offset-4" href="#lab">{dict.lab.title} ↓</a>
+        <div className="mt-5 flex flex-col items-center gap-3 sm:flex-row">
+          <a href="#origin" onClick={() => { sfx("blip"); progress.start(); }} className="btn-ghost">
             <Icon name="arrowDown" size={16} />
             {dict.hero.ctaStart}
           </a>
@@ -78,7 +83,7 @@ export function Hero() {
       <motion.a
         href="#origin"
         aria-label={dict.hero.scrollHint}
-        className="absolute bottom-8 z-10 flex flex-col items-center gap-1 text-[var(--color-gold-muted)]"
+        className="absolute bottom-3 max-[800px]:hidden [@media(max-height:850px)]:hidden z-10 flex flex-col items-center gap-1 text-[var(--color-gold-muted)]"
         animate={reduce ? undefined : { y: [0, 8, 0] }}
         transition={{ repeat: Infinity, duration: 1.8, ease: "easeInOut" }}
       >

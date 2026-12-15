@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { JourneyBackground } from "@/components/journey/JourneyBackground";
 import { Sakura } from "@/components/ui/Sakura";
 import { Hud } from "@/components/journey/Hud";
+import { Lab } from "@/components/journey/Lab";
 import { Hero } from "@/components/journey/Hero";
 import { Origin } from "@/components/journey/Origin";
 import { AgentsZone } from "@/components/journey/AgentsZone";
@@ -33,6 +34,7 @@ export function Journey() {
 
       <main className="relative">
         <Hero />
+        <Lab />
         <Origin />
         <AgentsZone />
         <BuildsZone />

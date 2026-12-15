@@ -401,7 +401,7 @@ const builds: Project[] = [
       en: "A live, fast and secure portfolio — high-res originals are never served to the public.",
     },
     stack: ["Next.js 16", "Firebase", "Cloud Functions", "App Hosting", "TypeScript"],
-    links: [{ type: "live", label: "threerec.com.br", url: "https://threerec.com.br" }],
+    links: [],
   },
   {
     id: "brsmartflow",

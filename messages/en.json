@@ -1,4 +1,21 @@
 {
+  "lab": {
+    "names": ["Command Center", "Knowledge Graph", "Root Cause Analysis", "Self-Healing", "Ansible AWX"],
+    "source": "GitHub",
+    "kicker": "AIOPS / 01",
+    "watch": "Watch the demo · 26s",
+    "title": "Live Engineering Lab",
+    "launch": "Simulate an incident",
+    "graph": "Explore the graph",
+    "intro": "Investigate an outage, trace the impact and verify recovery across ten services. Interactive demo with synthetic data.",
+    "steps": [
+      "Simulate a critical incident and monitor key metrics.",
+      "Explore dependencies and test failure impact.",
+      "Review the evidence and probable cause.",
+      "Inspect the proposed change before automation.",
+      "Simulate a playbook and check the outcome."
+    ]
+  },
   "meta": {
     "title": "Allan Oshima — AI/ML Engineer · Agents & AIOps",
     "description": "Gamified portfolio of Allan Oshima, AI/ML specialist. AI agents, intelligent automation, GenAI and AIOps. Walk through the projects as a journey.",

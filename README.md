@@ -59,3 +59,7 @@ formulário cai em `mailto:`. Domínio próprio: `docs/CUSTOM_DOMAIN.md`.
 ## Acessibilidade
 O Modo Jornada é a fonte de conteúdo/SEO, é navegável por teclado e respeita `prefers-reduced-motion`.
 O Arcade é uma camada opcional. Easter egg: o **Konami code** libera uma conquista secreta.
+
+## Live Engineering Lab
+
+The public bundle under public/lab and public/graph is an offline build of automation-cockpit and aiops-knowledge-graph. Refresh both directories from the corresponding lab branches using npm ci and npm run lab -w frontend in automation-cockpit, then npm ci and npm run build -- --mode lab in aiops-knowledge-graph/web. Replace the bundled directories with frontend/dist/lab and web/dist respectively. The PT/EN tours are silent screen captures of the sandbox. Never deploy the private Express application with these static files.
