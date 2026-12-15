@@ -5,7 +5,7 @@
     "kicker": "AIOPS / 01",
     "watch": "Watch the demo · 26s",
     "title": "Live Engineering Lab",
-    "launch": "Simulate an incident",
+    "launch": "Open Command Center",
     "graph": "Explore the graph",
     "intro": "Investigate an outage, trace the impact and verify recovery across ten services. Interactive demo with synthetic data.",
     "steps": [

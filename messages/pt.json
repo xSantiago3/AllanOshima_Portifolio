@@ -5,7 +5,7 @@
     "kicker": "AIOPS / 01",
     "watch": "Ver demonstração em vídeo · 26s",
     "title": "Live Engineering Lab",
-    "launch": "Simular incidente completo",
+    "launch": "Abrir Command Center",
     "graph": "Explorar o grafo",
     "intro": "Investigue uma falha, acompanhe o impacto e valide a recuperação de uma loja com dez serviços. Demonstração interativa com dados fictícios.",
     "steps": [
